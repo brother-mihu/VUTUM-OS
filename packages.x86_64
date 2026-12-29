@@ -1,0 +1,112 @@
+base
+linux-cachyos
+linux-cachyos-headers
+cachyos-settings
+linux-firmware
+amd-ucode
+intel-ucode
+
+# CachyOS & Chaotic-AUR repo support
+cachyos-keyring
+cachyos-mirrorlist
+chaotic-keyring
+chaotic-mirrorlist
+
+mkinitcpio
+mkinitcpio-archiso
+zstd
+
+grub
+efibootmgr
+syslinux
+
+btrfs-progs
+e2fsprogs
+dosfstools
+exfatprogs
+ntfsprogs
+gptfdisk
+parted
+lvm2
+cryptsetup
+
+# Network
+networkmanager
+iwd
+
+# Performance & stability
+zram-generator
+irqbalance
+earlyoom
+ananicy-cpp
+cachyos-ananicy-rules
+
+# Audio & Bluetooth
+pipewire
+pipewire-alsa
+pipewire-pulse
+pipewire-jack
+wireplumber
+bluez
+bluez-utils
+
+# Fonts & Localization
+noto-fonts
+noto-fonts-emoji
+ttf-jetbrains-mono-nerd
+
+# Tools & AUR helper
+sudo
+reflector
+btop
+git
+curl
+nano
+less
+paru
+fastfetch
+ufw
+unzip
+p7zip
+
+# Hardware info
+usbutils
+nvme-cli
+smartmontools
+dmidecode
+
+# Shell
+zsh
+
+# ISO / install helpers
+squashfs-tools
+mtools
+arch-install-scripts
+
+# Power & snapshots
+power-profiles-daemon
+snapper
+os-prober
+
+# GUI — Hyprland (minimal usable)
+hyprland
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+waybar
+rofi
+kitty
+thunar
+thunar-volman
+tumbler
+hyprpaper
+hyprlock
+wl-clipboard
+grim
+slurp
+swaync
+polkit-gnome
+gnome-keyring
+xorg-xwayland
+qt5-wayland
+qt6-wayland
+firefox
